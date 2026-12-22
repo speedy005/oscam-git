@@ -1,0 +1,2 @@
+OSCam Patch Manager 2.7.5
+Documentation-only Git revision check for r12083.
